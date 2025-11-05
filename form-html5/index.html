@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://kit.fontawesome.com/b5e1138f72.js"
+            crossorigin="anonymous"></script>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous">
+    </head>
+    <body class="bg-black">
+        <div class="container bg-white pb-4">
+            <div class="row">
+                <div class="col-12 mt-5">
+                    <!--inicio header -->
+                    <div
+                        class="header bg-light pt-2 ps-4 pb-1 border border-tertiary"><h1>Payment
+                            form
+                            example</h1></div>
+                    <!-- fin header -->
+                </div>
+            </div>
+            <div class="body border border-tertiary">
+                <div class="row">
+                    <div class="col-12">
+                        <!-- inicio risk -->
+                        <div class="alert alert-danger ms-4 me-4 mt-3"
+                            role="alert">
+                            <h5 class="mt-1">Some fields are missing</h5>
+                        </div>
+                        <!--  fin risk -->
+                    </div>
+                </div>
+                <!-- inicio primera fila info -->
+                <!-- inicio primer dato -->
+                <div class="row mb-3">
+                    <div class="col-5 ms-4">
+                        <h4>Card #</h4>
+                        <input type="number" name="number" value
+                            placeholder="XXXXXXXXXXXXXXXXXXXXXX"
+                            style="width: 500px;"
+                            class="border border-tertiary">
+                    </div>
+                    <!-- fin primer dato -->
+                    <!-- inicio segundo dato -->
+                    <div class="col-3">
+                        <h4>CVC #</h4>
+                        <input type="number" name="cvc" placeholder="0000"
+                            style="width: 300px;"
+                            class="border border-tertiary">
+                    </div>
+                    <!-- fin segundo dato -->
+                    <!-- inicio tercer dato -->
+                    <div class="col">
+                        <h4>Amount</h4><div class="d-flex"><h4>$</h4>
+                            <input type="number" name="cvc"
+                                placeholder="Amount"
+                                class="mb-1 border border-tertiary"
+                                style="width: 352px;"> </div>
+                    </div>
+                    <!-- fin tercer dato -->
+                </div>
+                <!-- fin primera fila info -->
+                <!-- inicio segunda fila -->
+                <!-- inicio primer dato 2da fila -->
+                <div class="row mb-3">
+                    <div class="col-6 ms-4">
+                        <h4>First name</h4>
+                        <input type="text" name="name" value
+                            style="width: 600px;"
+                            class="border border-tertiary">
+                    </div>
+                    <!-- fin primer dato 2da fila -->
+                    <!-- inicio segundo dato 2da fila-->
+                    <div class="col-5">
+                        <h4>Last name</h4>
+                        <input type="text" name="lastname" value
+                            style="width: 585px;"
+                            class="border border-tertiary">
+                    </div>
+                    <!-- fin segundo dato 2da fila-->
+
+                </div>
+                <!-- fin segunda fila -->
+                <!-- inicio tercera fila -->
+                <!-- 1er dato -->
+                <div class="row mb-3">
+                    <div class="col-6 ms-4">
+                        <h4>City</h4>
+                        <input type="text" name="city"
+                            class="border border-terciary"
+                            style="width: 600px;">
+                    </div>
+                    <!-- fin 1er dato -->
+                    <!-- inicio 2do dato -->
+                    <div class="col-2"><h4>State</h4>
+                        <select name="states" class="border border-tertiary"
+                            style="width: 200px;">
+                            <option value="Santiago">Santiago</option>
+                            <option value="Punta-Arenas">Punta Arenas</option>
+                            <option value="Iquique">Iquique</option>
+                            <option value="Antofagasta">Antofagasta</option>
+                            <option value="Temuco">Temuco</option>
+                            <option value="Arica">Arica</option>
+                            <option value="Concepcion">Concepcion</option>
+                            <option value="Puerto Montt">Puerto Montt</option>
+                            <option value="Vina-del-Mar">Vina Del Mar</option>
+                            <option value="Coyhaique">Coyhaique</option>
+                            <option value="Puerto Varas">Puerto Varas</option>
+                            <option value="Rancagua">Rancagua</option>
+                            <option value="San-Antonio">San Antonio</option>
+                            <option value="Valparaiso">Valparaiso</option>
+                            <option value="La-serena">La Serena</option>
+                            <option value="Puerto-Natales">Puerto
+                                Natales</option>
+                            <option value="Santa-Cruz">Santa Cruz</option>
+                            <option value="Calama">Calama</option>
+                            <option value="Copiapo">Copiapo</option>
+                            <option value="Vicuna">Vicuna</option>
+                            <option value="San-Fernando">San Fernando</option>
+                            <option value="Quintero">Quintero</option>
+                            <option value="Castro">Castro</option>
+                        </select></div>
+                    <!-- fin 2do dato -->
+                    <!-- inicio 3er dato -->
+                    <div class="col-3">
+                        <h4>Postal Code</h4>
+                        <input type="text" name="postal-code"
+                            style="width: 365px;"
+                            class="border border-tertiary">
+                    </div>
+                    <!-- fin 3er dato -->
+                </div>
+                <!-- fin 3ra fila -->
+                <!-- incio 4ta fila -->
+                <div class="row">
+                    <!-- inicio pagos -->
+                    <div class="col-6 ms-4">
+                        <h4>We Accept:</h4>
+                        <!--  -->
+                        <div class="radios mt-3">
+                            <input type="radio" name="pago"
+                                id="mastercard" class="ms-2">
+                            <label for="mastercard"><i
+                                    class="fa-brands fa-google-pay"></i></label>
+                            <!--  -->
+                            <input type="radio" name="pago"
+                                id="visa" class="ms-2">
+                            <label for="visa"><i
+                                    class="fa-brands fa-apple-pay"></i></label>
+                            <!--  -->
+                            <input type="radio" name="pago"
+                                id="pay" class="ms-2">
+                            <label for="amazon"><i
+                                    class="fa-brands fa-amazon-pay"></i></label>
+                            <!--  -->
+                            <input type="radio" name="pago"
+                                id="pay" class="ms-2">
+                            <label for="apple"><i
+                                    class="fa-brands fa-google-pay"></i></label>
+                        </div>
+                    </div>
+                    <!-- fin pagos -->
+                    <!-- inicio textarea -->
+                    <div class="col-5">
+                        <h4>Messagge</h4>
+                        <textarea name="messagge" id="messagge"
+                            style="width: 585px; height: 100px;"
+                            class="border border-tertiary"></textarea>
+                        <p>Add any notes here.</p>
+                    </div>
+                    <!-- fin text area -->
+                </div>
+                <!-- fin 4ta fila -->
+                <div class="col-12">
+                    <div
+                        class="header bg-light pt-3 pb-3 ps-4 pb-1 border border-tertiary d-flex justify-content-end"><button
+                            type="button"
+                            class="btn btn-secondary me-2">Cancel</button>
+                        <button
+                            type="button"
+                            class="btn btn-primary me-4">Send</button></div>
+                </div>
+            </div>
+            <!-- fin body -->
+        </div>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+    </body>
+</html>
